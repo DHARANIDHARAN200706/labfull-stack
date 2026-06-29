@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-logo">
+                <i class="fa-solid fa-leaf"></i>
+            </div>
+            
+            <nav class="side-nav dashboard-nav">
+                <!-- Requirement 3: Navigation Menu -->
+                <a href="#home" class="active" title="Home"><i class="fa-solid fa-house"></i></a>
+                <a href="#about" title="About"><i class="fa-solid fa-circle-info"></i></a>
+                <a href="#services" title="Services"><i class="fa-solid fa-briefcase"></i></a>
+                <a href="#registration" title="Registration"><i class="fa-solid fa-address-card"></i></a>
+                <a href="#contact" title="Contact"><i class="fa-solid fa-envelope"></i></a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <a href="#help" title="Help"><i class="fa-solid fa-circle-question"></i></a>
+                <a href="#logout" class="logout-btn" title="Logout"><i class="fa-solid fa-arrow-right-from-bracket"></i></a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            
+            <!-- Top Header -->
+            <header class="top-header">
+                <div class="header-titles">
+                    <!-- Requirement 2: Header with tagline -->
+                    <h1 class="logo-text">ExploreMore</h1>
+                    <span class="sub-title">Your Ultimate Travel Companion</span>
+                </div>
+                
+                <div class="header-actions">
+                    <!-- Date & Time -->
+                    <div id="datetime-display" class="datetime"></div>
+
+                    <!-- Notification -->
+                    <div class="notif-wrapper">
+                        <button id="notif-toggle" class="icon-btn outline-btn" title="Notifications">
+                            <i class="fa-solid fa-bell"></i>
+                            <span class="badge"></span>
+                        </button>
+                        <!-- Notification Panel -->
+                        <div id="notif-panel" class="notif-panel hidden">
+                            <h4>Notifications</h4>
+                            <ul>
+                                <li>Welcome to ExploreMore!</li>
+                                <li>New hidden gem in Bali added.</li>
+                                <li>Your profile is 80% complete.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Search Bar -->
+                    <div class="search-bar">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="text" placeholder="Search me...">
+                    </div>
+
+                    <!-- Theme Switcher -->
+                    <button id="theme-toggle" class="icon-btn outline-btn" title="Toggle Dark Mode">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+
+                    <!-- Avatar Profile -->
+                    <div class="avatar-circle">
+                        <span>dV</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="dashboard-scroll-area">
+                
+                <!-- Welcome Section -->
+                <section id="home" class="welcome-section animate-slide-in">
+                    <!-- Requirement 4: Introduction Section with <article> -->
+                    <article>
+                        <h2>Hello, <span class="highlight">dharanidharan V</span></h2>
+                        <p class="welcome-sub">View and control your travel plans here!</p>
+                        <p style="margin-top:0.5rem; color:var(--text-muted); font-size: 0.95rem; max-width: 600px;">Welcome to ExploreMore, your premier platform for planning trips, discovering hidden gems, and booking your ultimate global adventure. We make travel seamless.</p>
+                    </article>
+                </section>
+
+                <div id="dashboard" class="dashboard-grid">
+                    
+                    <!-- Top Left Stats Group -->
+                    <div class="card stat-main-card">
+                        <h3>Total Revenue</h3>
+                        <h1 class="main-stat">$<span class="counter" data-target="38729.61">0</span> <span class="stat-label">Total amount</span></h1>
+                        
+                        <div class="mini-chart">
+                            <div class="chart-info">
+                                <i class="fa-solid fa-arrow-trend-up"></i> 14%
+                                <span>Always see your earning updates</span>
+                            </div>
+                            <div class="bar-chart">
+                                <div class="bar" style="height: 40%"><span>Nov</span></div>
+                                <div class="bar" style="height: 60%"><span>Dec</span></div>
+                                <div class="bar" style="height: 80%"><span>Jan</span></div>
+                                <div class="bar" style="height: 100%"><span>Feb</span></div>
+                                <div class="bar" style="height: 70%"><span>Mar</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blue Gradient Card (Credit Card Style) -->
+                    <div class="card credit-card">
+                        <div class="card-top">
+                            <span>THE BANK OF ANYTHING</span>
+                        </div>
+                        <div class="chip"><i class="fa-solid fa-sim-card"></i></div>
+                        <div class="card-number">.... .... .... 2734</div>
+                        <div class="card-bottom">
+                            <div class="card-info">
+                                <span>3/18</span>
+                                <span>3/28</span>
+                                <h4>dharanidharan V</h4>
+                            </div>
+                            <div class="mastercard-logo">
+                                <div class="circle red"></div>
+                                <div class="circle yellow"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Simple Analytics Circle -->
+                    <div class="card analytics-card">
+                        <h3>Analytics</h3>
+                        <ul class="analytics-legend">
+                            <li><span class="dot done"></span> Done</li>
+                            <li><span class="dot prog"></span> In progress</li>
+                            <li><span class="dot todo"></span> To do</li>
+                        </ul>
+                        <div class="circle-chart">
+                            <div class="circle-inner">
+                                <h2><span class="counter" data-target="90">0</span>%</h2>
+                                <span>Done</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Secondary Grid -->
+                <div class="secondary-grid">
+                    
+                    <!-- List / Table style section -->
+                    <div class="card list-card">
+                        <h3>Last Transactions</h3>
+                        <div class="transaction-list">
+                            <div class="transaction-item">
+                                <div class="t-icon"><i class="fa-brands fa-apple"></i></div>
+                                <div class="t-details">
+                                    <h4>Apple</h4>
+                                    <span>03 April, 2024</span>
+                                </div>
+                                <div class="t-amount">$653</div>
+                            </div>
+                            <div class="transaction-item">
+                                <div class="t-icon"><img src="https://i.pravatar.cc/150?img=11" alt="User"></div>
+                                <div class="t-details">
+                                    <h4>Ralph Edwards</h4>
+                                    <span>01 April, 2024</span>
+                                </div>
+                                <div class="t-amount">$2,643</div>
+                            </div>
+                            <div class="transaction-item">
+                                <div class="t-icon"><img src="https://i.pravatar.cc/150?img=12" alt="User"></div>
+                                <div class="t-details">
+                                    <h4>Jerome Bell</h4>
+                                    <span>27 March, 2024</span>
+                                </div>
+                                <div class="t-amount">$20</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column Split -->
+                    <div class="right-split">
+                        
+                        <!-- Expenses & Income -->
+                        <div class="card expense-card">
+                            <h3>Expenses & Income</h3>
+                            <div class="expense-bars">
+                                <div class="e-bar">
+                                    <h2><span class="counter" data-target="60">0</span>%</h2>
+                                    <span>Expenses</span>
+                                    <div class="progress"><div class="fill blue" style="width: 60%"></div></div>
+                                </div>
+                                <div class="e-bar">
+                                    <h2><span class="counter" data-target="40">0</span>%</h2>
+                                    <span>Income</span>
+                                    <div class="progress"><div class="fill yellow" style="width: 40%"></div></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Dark Premium Card -->
+                        <div class="card premium-card">
+                            <div class="premium-content">
+                                <i class="fa-regular fa-gem"></i>
+                                <div>
+                                    <h4>More features?</h4>
+                                    <p>Update your account to premium to get more features</p>
+                                </div>
+                            </div>
+                            <button class="btn-premium">Go to premium</button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Assignment Specific Requirements below -> Keeping them themed -->
+                
+                <!-- 8. Image/Banner Slider -->
+                <section class="slider-section card">
+                    <h3 style="margin-bottom: 1rem;">Destinations</h3>
+                    <div class="slider-container" id="slider">
+                        <img src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1200&q=80" class="slide active" alt="Dest 1">
+                        <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=1200&q=80" class="slide" alt="Dest 2">
+                        <img src="https://images.unsplash.com/photo-1588668214407-6ea9a6d8c272?w=1200&q=80" class="slide" alt="Dest 3">
+                        
+                        <button id="prevSlide" class="slider-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+                        <button id="nextSlide" class="slider-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+                    </div>
+                </section>
+
+                <div class="two-column">
+                    <!-- About Section -->
+                    <section id="about" class="features-section card">
+                        <h3 style="margin-bottom: 1.5rem;">About Us</h3>
+                        <div class="features-grid">
+                            <div class="feature-card">
+                                <i class="fa-solid fa-globe feature-icon rotate-hover"></i>
+                                <h4>Global Exploration</h4>
+                            </div>
+                            <div class="feature-card">
+                                <i class="fa-solid fa-mask feature-icon bounce-hover"></i>
+                                <h4>Hidden Spots</h4>
+                            </div>
+                            <div class="feature-card">
+                                <i class="fa-solid fa-map-location-dot feature-icon pulse-hover"></i>
+                                <h4>Live Maps</h4>
+                            </div>
+                            <div class="feature-card">
+                                <i class="fa-solid fa-robot feature-icon rotate-hover"></i>
+                                <h4>AI Suggestions</h4>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 7. Services Section -->
+                    <section id="services" class="services-section card">
+                        <h3 style="margin-bottom: 1.5rem;">Our Services</h3>
+                        <ol class="styled-list ordered">
+                            <li>Trip Planning & Itinerary Creation</li>
+                            <li>Hotel and Resort Booking</li>
+                            <li>Local Guide Hiring</li>
+                            <li>Transportation & Flight Booking</li>
+                        </ol>
+                    </section>
+                </div>
+
+                <!-- Application Modules Table -->
+                <section id="reports" class="table-section card">
+                    <h3 style="margin-bottom: 1.5rem;">Application Modules</h3>
+                    <div class="table-responsive">
+                        <table class="styled-table">
+                            <thead>
+                                <tr>
+                                    <th>Module ID</th>
+                                    <th>Module Name</th>
+                                    <th>Description</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>MOD-001</td>
+                                    <td>User Authentication</td>
+                                    <td>Handles user registration, login, and profile management.</td>
+                                </tr>
+                                <tr>
+                                    <td>MOD-002</td>
+                                    <td>Interactive Mapping</td>
+                                    <td>Integrates map APIs to show locations and hidden spots.</td>
+                                </tr>
+                                <tr>
+                                    <td>MOD-003</td>
+                                    <td>Booking Engine</td>
+                                    <td>Processes travel bookings and transactions securely.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- 12. & 13. Registration Form with JS Validation -->
+                <!-- Registration Form Section (Requirements 5-17) -->
+                <section id="registration" class="form-section card">
+                    <h3 style="margin-bottom: 1.5rem;">New User Registration</h3>
+                    <form id="regForm" class="registration-form">
+                        
+                        <!-- Req 6: Name Field -->
+                        <div class="form-group">
+                            <label for="fname">Full Name</label>
+                            <input type="text" id="fname" name="fname" placeholder="Enter full name" required>
+                            <span class="error-msg" id="fnameError"></span>
+                        </div>
+                        
+                        <!-- Req 7: Email Field -->
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+                            <span class="error-msg" id="emailError"></span>
+                        </div>
+
+                        <!-- Req 8: Phone Number -->
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="10-digit number" pattern="[0-9]{10}" required>
+                            <span class="error-msg" id="phoneError"></span>
+                        </div>
+
+                        <!-- Req 9: Date of Birth -->
+                        <div class="form-group">
+                            <label for="dob">Date of Birth</label>
+                            <input type="date" id="dob" name="dob" required>
+                            <span class="error-msg" id="dobError"></span>
+                        </div>
+                        
+                        <!-- Req 10: Preferred Time -->
+                        <div class="form-group">
+                            <label for="ptime">Preferred Time</label>
+                            <input type="time" id="ptime" name="ptime" required>
+                        </div>
+                        
+                        <!-- Req 11: Age -->
+                        <div class="form-group">
+                            <label for="age">Age</label>
+                            <input type="number" id="age" name="age" min="18" max="100" placeholder="18-100" required>
+                        </div>
+
+                        <!-- Req 15: Gender -->
+                        <div class="form-group full-width">
+                            <label>Gender</label>
+                            <div class="radio-group">
+                                <input type="radio" id="male" name="gender" value="Male" required>
+                                <label for="male">Male</label>
+                                <input type="radio" id="female" name="gender" value="Female" required>
+                                <label for="female">Female</label>
+                            </div>
+                            <span class="error-msg" id="genderError"></span>
+                        </div>
+                        
+                        <!-- Req 16: Skills/Interests -->
+                        <div class="form-group full-width">
+                            <label>Travel Interests</label>
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="hiking" name="interests" value="Hiking">
+                                <label for="hiking">Hiking</label>
+                                <input type="checkbox" id="photography" name="interests" value="Photography">
+                                <label for="photography">Photography</label>
+                                <input type="checkbox" id="culture" name="interests" value="Culture">
+                                <label for="culture">Culture</label>
+                            </div>
+                        </div>
+
+                        <!-- Req 14: Address -->
+                        <div class="form-group full-width">
+                            <label for="address">Address</label>
+                            <textarea id="address" name="address" rows="2" placeholder="Enter full address" required></textarea>
+                            <span class="error-msg" id="addressError"></span>
+                        </div>
+                        
+                        <!-- Req 12 & 13: Editable Area and Spell Check -->
+                        <div class="form-group full-width">
+                            <label>Additional Comments (Editable Area)</label>
+                            <div class="editable-area" contenteditable="true" spellcheck="true" data-placeholder="Enter additional comments or notes here..."></div>
+                        </div>
+
+                        <!-- Req 17: Form Controls -->
+                        <div class="form-actions full-width">
+                            <button type="submit" class="btn-submit">Submit</button>
+                            <button type="reset" class="btn-reset">Reset</button>
+                            <button type="button" class="btn-cancel" onclick="document.getElementById('regForm').reset();">Cancel</button>
+                        </div>
+                    </form>
+                </section>
+
+                <!-- Req 18: HTML5 Footer (with Contact info) -->
+                <footer id="contact" class="footer-area" style="flex-direction: column; gap: 1rem; text-align: center;">
+                    <div class="social-links">
+                        <a href="#" class="pulse-hover"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="pulse-hover"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="pulse-hover"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                    <div>
+                        <p>&copy; 2026 Travel Explorer. Designed by dharanidharan V. | Assignment Project</p>
+                        <p style="margin-top: 0.5rem;">Institution Name: Example University | Contact: contact@travelexplorer.com</p>
+                    </div>
+                </footer>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- 16. Scroll to Top Button -->
+    <button id="scrollTopBtn" title="Go to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <!-- External Script linking -->
+    <script src="script.js"></script>
+</body>
+</html>
