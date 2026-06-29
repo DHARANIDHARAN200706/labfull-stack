@@ -19,12 +19,13 @@
             </div>
             
             <nav class="side-nav dashboard-nav">
-                <!-- Requirement 3: Navigation Menu -->
+                <!-- Requirement 2: Navigation Menu -->
                 <a href="#home" class="active" title="Home"><i class="fa-solid fa-house"></i></a>
-                <a href="#about" title="About"><i class="fa-solid fa-circle-info"></i></a>
+                <a href="#dashboard" title="Dashboard"><i class="fa-solid fa-chart-pie"></i></a>
+                <a href="#features" title="Features"><i class="fa-solid fa-star"></i></a>
                 <a href="#services" title="Services"><i class="fa-solid fa-briefcase"></i></a>
-                <a href="#registration" title="Registration"><i class="fa-solid fa-address-card"></i></a>
-                <a href="#contact" title="Contact"><i class="fa-solid fa-envelope"></i></a>
+                <a href="#reports" title="Reports"><i class="fa-solid fa-folder-open"></i></a>
+                <a href="#contact" title="Contact"><i class="fa-solid fa-address-book"></i></a>
             </nav>
 
             <div class="sidebar-bottom">
@@ -91,7 +92,11 @@
                     <article>
                         <h2>Hello, <span class="highlight">dharanidharan V</span></h2>
                         <p class="welcome-sub">View and control your travel plans here!</p>
-                        <p style="margin-top:0.5rem; color:var(--text-muted); font-size: 0.95rem; max-width: 600px;">Welcome to ExploreMore, your premier platform for planning trips, discovering hidden gems, and booking your ultimate global adventure. We make travel seamless.</p>
+                        <div style="margin-top:0.5rem; color:var(--text-muted); font-size: 0.95rem; max-width: 600px; display:flex; flex-direction:column; gap:0.5rem;">
+                            <p><strong>ExploreMore</strong> - Your ultimate platform for planning trips and discovering hidden gems.</p>
+                            <p><strong>Vision:</strong> To make global adventure accessible and seamless for everyone.</p>
+                            <p><strong>Mission:</strong> To provide top-tier travel insights, personalized itineraries, and secure booking solutions.</p>
+                        </div>
                     </article>
                 </section>
 
@@ -240,9 +245,9 @@
                 </section>
 
                 <div class="two-column">
-                    <!-- About Section -->
-                    <section id="about" class="features-section card">
-                        <h3 style="margin-bottom: 1.5rem;">About Us</h3>
+                    <!-- Features Section -->
+                    <section id="features" class="features-section card">
+                        <h3 style="margin-bottom: 1.5rem;">Platform Features</h3>
                         <div class="features-grid">
                             <div class="feature-card">
                                 <i class="fa-solid fa-globe feature-icon rotate-hover"></i>
@@ -335,6 +340,13 @@
                             <span class="error-msg" id="phoneError"></span>
                         </div>
 
+                        <!-- Password -->
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" name="password" placeholder="Min 6 characters" required>
+                            <span class="error-msg" id="passwordError"></span>
+                        </div>
+
                         <!-- Req 9: Date of Birth -->
                         <div class="form-group">
                             <label for="dob">Date of Birth</label>
@@ -410,7 +422,8 @@
                     </div>
                     <div>
                         <p>&copy; 2026 Travel Explorer. Designed by dharanidharan V. | Assignment Project</p>
-                        <p style="margin-top: 0.5rem;">Institution Name: Example University | Contact: contact@travelexplorer.com</p>
+                        <p style="margin-top: 0.5rem;"><strong>Email:</strong> contact@travelexplorer.com | <strong>Phone:</strong> +1 (800) 123-4567</p>
+                        <p style="margin-top: 0.5rem;"><strong>Address:</strong> 123 Travel Avenue, Wanderlust City, World</p>
                     </div>
                 </footer>
 
